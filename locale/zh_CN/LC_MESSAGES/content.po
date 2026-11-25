@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OTRS User Manual 7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-05 15:09+0000\n"
+"POT-Creation-Date: 2026-11-25 10:37+0000\n"
 "PO-Revision-Date: 2019-03-25 07:52+0000\n"
 "Last-Translator: 汇民 王 <whuim@qq.com>, 2019\n"
 "Language-Team: Chinese (China) (https://www.transifex.com/otrs/teams/23435/zh_CN/)\n"
@@ -66,7 +66,7 @@ msgstr "系统管理"
 
 #: ../content/agent/admin.rst:4
 #, fuzzy
-msgid "This menu item opens the administrator interface, which is described very detailed in the `Administration Manual <https://doc.otobo.org/manual/admin/stable/en/content/index.html>`__."
+msgid "This menu item opens the administrator interface, which is described very detailed in the `Administration Manual <https://doc.otobo.org/manual/admin/11.1/en/content/index.html>`__."
 msgstr "此菜单项打开管理员界面，在 `系统管理手册 <https://doc.otrs.com/doc/manual/admin/stable/en/content/index.html>`__ 中对此进行了详细说明。"
 
 #: ../content/agent/admin.rst:8 ../content/agent/faq/category-management.rst:6
@@ -265,7 +265,9 @@ msgid "System configuration ``PreferencesGroups###GoogleAuthenticatorSecretKey``
 msgstr "要使用此功能需要激活系统配置 ``PreferencesGroups###GoogleAuthenticatorSecretKey``。"
 
 #: ../content/agent/avatar/personal-preferences.rst:60
-msgid "This is a two factor authentication token described in `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
+#, fuzzy
+#| msgid "This is a two factor authentication token described in `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
+msgid "This is a two factor authentication token described in `RFC6238 <https://www.rfc-editor.org/info/rfc6238/>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
 msgstr "这是一个在 `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ 中描述的双因素身份验证令牌，以提高帐户安全性。 `Google 身份验证器 <https://en.wikipedia.org/wiki/Google_Authenticator>`__ 是一个生成令牌的移动应用程序，但可以使用任何其他生成器应用程序。"
 
 #: ../content/agent/avatar/personal-preferences.rst:66
@@ -298,7 +300,7 @@ msgstr "头像小部件"
 
 #: ../content/agent/avatar/personal-preferences.rst:89
 #, fuzzy
-msgid "It is not possible to upload an avatar image directly in OTOBO. You have to register your email address on `Gravatar <https://www.gravatar.com/>`__ to use this feature. Otherwise the first letters of first name and last name will be displayed."
+msgid "It is not possible to upload an avatar image directly in OTOBO. You have to register your email address on `Gravatar <https://gravatar.com/>`__ to use this feature. Otherwise the first letters of first name and last name will be displayed."
 msgstr "无法直接在 OTRS 中上传头像图片。 您必须在 `Gravatar <https://www.gravatar.com/>`__ 上注册您的电子邮件地址才能使用此功能。 否则，将显示名字和姓氏的第一个字母。"
 
 #: ../content/agent/avatar/personal-preferences.rst:95
@@ -322,7 +324,7 @@ msgstr "默认情况下仅列出那些 OTRS 翻译率超过95％的语言。 要
 
 #: ../content/agent/avatar/personal-preferences.rst:109
 #, fuzzy
-msgid "Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/developer/10.0/en/content/contributing/translate.html>`__ for more information about translating OTOBO."
+msgid "Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/dev/11.1/en/content/contributing/translate.html>`__ for more information about translating OTOBO."
 msgstr "不完整翻译状态的语言在靠下的位置，但您可以帮助改进翻译。 有关翻译 OTRS 的更多信息，请参阅 `开发人员手册 <https://doc.otrs.com/doc/manual/developer/7.0/en/content/contributing/translate.html>`__。"
 
 #: ../content/agent/avatar/personal-preferences.rst:114
@@ -2450,7 +2452,9 @@ msgid "Regular expression patterns can be embedded in the query string by wrappi
 msgstr "可以通过用斜杠裹住将正则表达式模式嵌入到查询字符串中（例如 ``/joh?n(ath[oa]n)/``）。"
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:166
-msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ chapter of the Elasticsearch documentation."
+#, fuzzy
+#| msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ chapter of the Elasticsearch documentation."
+msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-regexp-query#regexp-syntax>`__ chapter of the Elasticsearch documentation."
 msgstr "支持的正则表达式语法在 Elasticsearch 文档的 `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ 章节中解释。"
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:174
@@ -2571,7 +2575,9 @@ msgid "If any of these characters need to be used in search queries, then they m
 msgstr "如果需要在搜索查询中使用这些字符中的任何一个，那么您应该使用前导反斜杠来转义它们。 例如，要搜索术语 *(1+1)=2*，您必须将查询字符串写为 ``\\(1\\+1\\)\\=2`` 。"
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:219
-msgid "More information can be found in the `Query string syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ chapter of the Elasticsearch documentation."
+#, fuzzy
+#| msgid "More information can be found in the `Query string syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ chapter of the Elasticsearch documentation."
+msgid "More information can be found in the `Query string syntax <https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-query-string-query#query-string-syntax>`__ chapter of the Elasticsearch documentation."
 msgstr "更多信息可以在Elasticsearch文档的 `查询字符串语法 <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ 章节中找到。"
 
 #: ../content/agent/faq.rst:2

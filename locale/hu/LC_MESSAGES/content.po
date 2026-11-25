@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OTRS User Manual 7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-05 15:09+0000\n"
+"POT-Creation-Date: 2026-11-25 10:37+0000\n"
 "PO-Revision-Date: 2026-07-16 14:13+0000\n"
 "Last-Translator: Balázs Úr <balazs@urbalazs.hu>\n"
 "Language-Team: Hungarian <http://translate.otobo.org/projects/otobo-11-1/manuals/otobo-user-manual/hu/>\n"
@@ -59,7 +59,7 @@ msgstr "Adminisztráció"
 
 #: ../content/agent/admin.rst:4
 #, fuzzy
-msgid "This menu item opens the administrator interface, which is described very detailed in the `Administration Manual <https://doc.otobo.org/manual/admin/stable/en/content/index.html>`__."
+msgid "This menu item opens the administrator interface, which is described very detailed in the `Administration Manual <https://doc.otobo.org/manual/admin/11.1/en/content/index.html>`__."
 msgstr "Ez a menüpont az adminisztrátori felületet nyitja meg, amelyet az `adminisztrátori kézikönyv <https://doc.otrs.com/doc/manual/admin/stable/hu/content/index.html>`__ mutat be részletesen."
 
 #: ../content/agent/admin.rst:8 ../content/agent/faq/category-management.rst:6
@@ -258,7 +258,9 @@ msgid "System configuration ``PreferencesGroups###GoogleAuthenticatorSecretKey``
 msgstr "A ``PreferencesGroups###GoogleAuthenticatorSecretKey`` rendszerbeállítás aktiválása szükséges a funkció használatához."
 
 #: ../content/agent/avatar/personal-preferences.rst:60
-msgid "This is a two factor authentication token described in `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
+#, fuzzy
+#| msgid "This is a two factor authentication token described in `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
+msgid "This is a two factor authentication token described in `RFC6238 <https://www.rfc-editor.org/info/rfc6238/>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
 msgstr "Ez egy kétlépcsős hitelesítési token, amit az `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ ír le a fiók biztonságának növelése érdekében. A `Google hitelesítő <https://en.wikipedia.org/wiki/Google_Authenticator>`__ egy mobil alkalmazás tokenek előállításához, de bármilyen egyéb előállító alkalmazás is használható."
 
 #: ../content/agent/avatar/personal-preferences.rst:66
@@ -291,7 +293,7 @@ msgstr "Avatár felületi elem"
 
 #: ../content/agent/avatar/personal-preferences.rst:89
 #, fuzzy
-msgid "It is not possible to upload an avatar image directly in OTOBO. You have to register your email address on `Gravatar <https://www.gravatar.com/>`__ to use this feature. Otherwise the first letters of first name and last name will be displayed."
+msgid "It is not possible to upload an avatar image directly in OTOBO. You have to register your email address on `Gravatar <https://gravatar.com/>`__ to use this feature. Otherwise the first letters of first name and last name will be displayed."
 msgstr "Nem lehetséges egy avatárképet közvetlenül feltölteni az OTRS-be. A funkció használatához regisztrálnia kell az e-mail címét a `Gravatar <https://www.gravatar.com/>`__ oldalon. Egyébként a keresztnév és a vezetéknév első betűi lesznek megjelenítve."
 
 #: ../content/agent/avatar/personal-preferences.rst:95
@@ -315,7 +317,7 @@ msgstr "Csak azok a nyelvek vannak felsorolva alapértelmezetten, amelyeken az O
 
 #: ../content/agent/avatar/personal-preferences.rst:109
 #, fuzzy
-msgid "Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/developer/10.0/en/content/contributing/translate.html>`__ for more information about translating OTOBO."
+msgid "Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/dev/11.1/en/content/contributing/translate.html>`__ for more information about translating OTOBO."
 msgstr "A befejezetlen nyelvek fordítási állapota alacsony, de segíthet a fordítás növelésében. Nézze meg a `fejlesztői kézikönyvet <https://doc.otrs.com/doc/manual/developer/7.0/hu/content/contributing/translate.html>`__ az OTRS fordításával kapcsolatos további információkért."
 
 #: ../content/agent/avatar/personal-preferences.rst:114
@@ -2431,7 +2433,9 @@ msgid "Regular expression patterns can be embedded in the query string by wrappi
 msgstr "Reguláris kifejezés minták is lehetnek a keresési karakterláncban perjelekkel közrefogva (például ``/joh?n(ath[oa]n)/``)."
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:166
-msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ chapter of the Elasticsearch documentation."
+#, fuzzy
+#| msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ chapter of the Elasticsearch documentation."
+msgid "The supported regular expression syntax is explained in `Regular expression syntax <https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-regexp-query#regexp-syntax>`__ chapter of the Elasticsearch documentation."
 msgstr "A támogatott reguláris kifejezés szintaxisát az Elasticsearch dokumentációjának `Regular expression syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-regexp-query.html#regexp-syntax>`__ fejezetében magyarázzák el (angol nyelven)."
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:174
@@ -2552,7 +2556,9 @@ msgid "If any of these characters need to be used in search queries, then they m
 msgstr "Ha ezen karakterek közül bármelyiket használni kellene a keresési kérésekben, akkor el kell fednie azokat egy eléjük írt visszafelé mutató perjellel. Például az *(1+1)=2* kifejezésre történő kereséshez a következő formában kell használnia a keresési karakterláncot: ``\\(1\\+1\\)\\=2``."
 
 #: ../content/agent/elasticsearch/elasticsearch.rst:219
-msgid "More information can be found in the `Query string syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ chapter of the Elasticsearch documentation."
+#, fuzzy
+#| msgid "More information can be found in the `Query string syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ chapter of the Elasticsearch documentation."
+msgid "More information can be found in the `Query string syntax <https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-query-string-query#query-string-syntax>`__ chapter of the Elasticsearch documentation."
 msgstr "További információk találhatók az Elasticsearch dokumentációjának `Query string syntax <https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax>`__ fejezetében (angol nyelven)."
 
 #: ../content/agent/faq.rst:2
