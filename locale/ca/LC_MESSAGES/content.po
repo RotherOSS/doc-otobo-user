@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OTOBO User Manual 11.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-25 10:38+0000\n"
+"POT-Creation-Date: 2026-12-03 14:04+0000\n"
 "PO-Revision-Date: 2026-03-03 14:33+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Catalan <http://translate.otobo.org/projects/manual-otobo-user-agent/user-manual-otobo-11/ca/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 #: ../content/agent/calendar.rst:12 ../content/agent/chat.rst:21
 #: ../content/agent/customers.rst:7 ../content/agent/dashboard.rst:26
 #: ../content/agent/faq.rst:11 ../content/agent/reports.rst:7
-#: ../content/agent/search.rst:7 ../content/agent/tickets.rst:30
+#: ../content/agent/search.rst:11 ../content/agent/tickets.rst:30
 #: ../content/customer.rst:6 ../content/customer/avatar.rst:6
 #: ../content/index.rst:36
 msgid "Contents"
@@ -752,7 +752,7 @@ msgid "To delete an appointment:"
 msgstr ""
 
 #: ../content/agent/calendar/calendar-overview.rst:79
-#: ../content/agent/faq/search.rst:57 ../content/agent/tickets/search.rst:42
+#: ../content/agent/faq/search.rst:57 ../content/agent/tickets/search.rst:52
 msgid "Click on the *Delete* button."
 msgstr ""
 
@@ -2994,23 +2994,23 @@ msgstr ""
 msgid "The dialog is divided into three parts: *Templates*, *Filters in use* and *Additional filters*."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:16 ../content/agent/tickets/search.rst:16
+#: ../content/agent/faq/search.rst:16 ../content/agent/tickets/search.rst:24
 msgid "Templates"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:18 ../content/agent/tickets/search.rst:18
+#: ../content/agent/faq/search.rst:18
 msgid "This part of the dialog can be used to save a search template for further usage."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:20 ../content/agent/tickets/search.rst:20
+#: ../content/agent/faq/search.rst:20 ../content/agent/tickets/search.rst:28
 msgid "To create a new search template:"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:22 ../content/agent/tickets/search.rst:22
+#: ../content/agent/faq/search.rst:22 ../content/agent/tickets/search.rst:30
 msgid "Click on the *Create New* button."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:23 ../content/agent/tickets/search.rst:23
+#: ../content/agent/faq/search.rst:23 ../content/agent/tickets/search.rst:31
 msgid "Enter a name for the search template."
 msgstr ""
 
@@ -3018,26 +3018,26 @@ msgstr ""
 msgid "Click on the *Add* button."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:25 ../content/agent/tickets/search.rst:24
+#: ../content/agent/faq/search.rst:25 ../content/agent/tickets/search.rst:32
 msgid "Add some search criteria."
 msgstr ""
 
 #: ../content/agent/faq/search.rst:26 ../content/agent/faq/search.rst:31
-#: ../content/agent/faq/search.rst:43 ../content/agent/tickets/search.rst:25
-#: ../content/agent/tickets/search.rst:30
+#: ../content/agent/faq/search.rst:43
 msgid "Click on the *Run Search* button."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:28 ../content/agent/tickets/search.rst:27
+#: ../content/agent/faq/search.rst:28 ../content/agent/tickets/search.rst:40
 msgid "To use a saved search template:"
 msgstr ""
 
 #: ../content/agent/faq/search.rst:30 ../content/agent/faq/search.rst:40
-#: ../content/agent/faq/search.rst:56 ../content/agent/tickets/search.rst:29
+#: ../content/agent/faq/search.rst:56 ../content/agent/tickets/search.rst:42
+#: ../content/agent/tickets/search.rst:51
 msgid "Select a template from the drop-down list."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:36 ../content/agent/tickets/search.rst:35
+#: ../content/agent/faq/search.rst:36 ../content/agent/tickets/search.rst:38
 msgid "Search Templates Dialog"
 msgstr ""
 
@@ -3058,55 +3058,55 @@ msgid "The results will be opened in *Search Results* screen to see all matched 
 msgstr ""
 
 #: ../content/agent/faq/search.rst:50 ../content/agent/search/search.rst:17
-#: ../content/agent/tickets/search.rst:54
+#: ../content/agent/tickets/search.rst:20
 msgid "Search Results Screen"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:54 ../content/agent/tickets/search.rst:40
+#: ../content/agent/faq/search.rst:54 ../content/agent/tickets/search.rst:45
 msgid "To delete a saved search template:"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:61 ../content/agent/tickets/search.rst:46
+#: ../content/agent/faq/search.rst:61
 msgid "The template will be deleted immediately without confirmation!"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:65 ../content/agent/tickets/search.rst:58
+#: ../content/agent/faq/search.rst:65
 msgid "Filters in use"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:67 ../content/agent/tickets/search.rst:60
+#: ../content/agent/faq/search.rst:67
 msgid "This part lists the filters, that are used for the search."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:69 ../content/agent/tickets/search.rst:62
+#: ../content/agent/faq/search.rst:69
 msgid "Additional filters can be added in the *Additional filters* part of the screen, and filters can be removed by clicking on the *⊟* button next to the field."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:73 ../content/agent/tickets/search.rst:66
+#: ../content/agent/faq/search.rst:73
 msgid "Additional filters"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:75 ../content/agent/tickets/search.rst:68
+#: ../content/agent/faq/search.rst:75
 msgid "This part is for adding more filters and selecting the output format of the results."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:78 ../content/agent/tickets/search.rst:71
+#: ../content/agent/faq/search.rst:78 ../content/agent/tickets/search.rst:72
 msgid "Add another attribute"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:78 ../content/agent/tickets/search.rst:71
+#: ../content/agent/faq/search.rst:78 ../content/agent/tickets/search.rst:72
 msgid "Select an extra attribute from the drop-down list to be used in the search."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:81 ../content/agent/tickets/search.rst:74
+#: ../content/agent/faq/search.rst:81 ../content/agent/tickets/search.rst:75
 msgid "Output"
 msgstr ""
 
-#: ../content/agent/faq/search.rst:81 ../content/agent/tickets/search.rst:74
+#: ../content/agent/faq/search.rst:81 ../content/agent/tickets/search.rst:75
 msgid "Select the output format of the result."
 msgstr ""
 
-#: ../content/agent/faq/search.rst:83 ../content/agent/tickets/search.rst:76
+#: ../content/agent/faq/search.rst:83
 msgid "You can start the search by clicking on the *Run search* button."
 msgstr ""
 
@@ -4014,7 +4014,95 @@ msgid "The name of the dynamic fields added to the system. The list of dynamic f
 msgstr ""
 
 #: ../content/agent/search.rst:4
-msgid "Search function can be used to search everything inside OTOBO. This function looks for the search term in tickets, articles and FAQ articles, as well as in attached documents."
+msgid "OTOBO offers several ways to find information."
+msgstr ""
+
+#: ../content/agent/search.rst:6
+msgid "The :doc:`Ticket Search <tickets/search>` finds tickets based on various criteria like state, queue, owner or dynamic fields."
+msgstr ""
+
+#: ../content/agent/search.rst:7
+msgid "The :doc:`FAQ Search <faq/search>` finds FAQ articles based on various criteria like category, language or keywords."
+msgstr ""
+
+#: ../content/agent/search.rst:8
+msgid "The :doc:`search/elastic` finds tickets, customers, customer users and config items while you type. It is only available if Elasticsearch is activated in your system."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:2
+msgid "Elasticsearch"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:4
+msgid "If Elasticsearch is activated in your system, the *Elasticsearch* field is shown in the header of every agent screen. Use it to quickly find tickets, customers, customer users and config items by a full-text search."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:11
+msgid "Header with the Elasticsearch field next to the agent avatar and the toolbar icons"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:11
+msgid "Elasticsearch Field"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:13
+msgid "To search for something:"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:15
+msgid "Click on the *Elasticsearch* field or press the access key ``u``."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:16
+msgid "Enter at least two characters. The *Results* dialog opens and is updated while you type."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:18
+msgid "Click on a result to open it."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:23
+msgid "Results dialog listing one ticket with ticket number, title, queue and age"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:23
+msgid "Results Dialog"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:25
+msgid "The *Results* dialog groups the results into *Tickets*, *Customers*, *Customer Users* and *ConfigItems*. A group is only shown if it contains results."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:28
+msgid "To see all matching tickets, press the *Enter* key in the *Elasticsearch* field. The ticket search results screen opens. If the search finds only one ticket, the ticket opens directly."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:34
+msgid "How the Search Works"
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:36
+msgid "OTOBO adds an asterisk ``*`` before and after your search term: ``print`` becomes ``*print*``. The search term is therefore also found inside longer words, for example in *printer* and *blueprint*."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:40
+msgid "If you enter several words, OTOBO finds results that contain at least one of the words: ``printer error`` becomes ``*printer error*`` and finds tickets with *printer* or *error*."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:43
+msgid "To find results that contain all words, enter ``AND`` between the words: ``printer AND error`` becomes ``*printer AND error*`` and finds only tickets with both *printer* and *error*."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:48
+msgid "Phrase search is not possible. Quotation marks around several words do not find this exact phrase."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:53
+msgid "The search has been improved considerably in OTOBO 11.1."
+msgstr ""
+
+#: ../content/agent/search/elastic.rst:57
+msgid "An administrator has to activate Elasticsearch before the *Elasticsearch* field is shown. Without it, use the :doc:`Ticket Search <../tickets/search>` or the :doc:`FAQ Search <../faq/search>`."
 msgstr ""
 
 #: ../content/agent/search/search.rst:4
@@ -5128,12 +5216,165 @@ msgstr ""
 msgid "Use this screen to search for tickets based on various criteria. The ticket search screen is available in the *Search* menu item of the *Tickets* menu."
 msgstr ""
 
-#: ../content/agent/tickets/search.rst:37
-msgid "If only one ticket matches, the :doc:`ticket-zoom` will be opened. Otherwise you will be redirected to *Search Results* screen to see all matched tickets."
+#: ../content/agent/tickets/search.rst:14
+msgid "If only one ticket matches, the :doc:`ticket-zoom` opens. Otherwise the *Search Results* screen shows all matching tickets."
 msgstr ""
 
-#: ../content/agent/tickets/search.rst:48
-msgid "Use the *Profile link* button to go directly to *Search Results* screen. This is the permanent link of the search template."
+#: ../content/agent/tickets/search.rst:26
+msgid "Use this part of the dialog to save search criteria as a template for later use."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:33
+#: ../content/agent/tickets/search.rst:43
+msgid "Click on the *Run search* button."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:49
+msgid "The template is deleted immediately without confirmation."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:54
+msgid "To open the *Search Results* screen of a template directly, use the *Profile link* button. It contains the permanent link of the search template."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:59
+msgid "Filters in Use"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:61
+msgid "This part lists the filters that are used for the search."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:63
+msgid "To remove a filter, click on the *⊟* button next to the field."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:67
+msgid "Additional Filters"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:69
+msgid "Use this part to add more filters and to select the output format of the results."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:77
+msgid "To start the search, click on the *Run search* button."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:81
+msgid "Fulltext Search"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:83
+msgid "The *Fulltext* filter searches the ticket title and the *From*, *To*, *Cc*, *Bcc*, *Subject* and *Body* fields of all articles. The search is not case-sensitive."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:86
+msgid "OTOBO adds an asterisk ``*`` before and after each search word: ``print`` becomes ``*print*``. The search word is therefore also found inside longer words, for example in *printer* and *blueprint*."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:90
+msgid "If you enter several words, OTOBO finds only tickets that contain all of the words: ``printer error`` becomes ``*printer* AND *error*``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:93
+msgid "You can combine search words with the following operators:"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:99
+msgid "Operator"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:100
+msgid "Meaning"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:101
+msgid "``AND``, ``&&``, ``+`` or a space"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:102
+msgid "The ticket contains both words: ``printer AND error``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:103
+msgid "``OR`` or ``||``"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:104
+msgid "The ticket contains at least one of the words: ``printer OR scanner``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:105
+msgid "``!``"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:106
+msgid "The ticket does not contain the word: ``printer !error``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:107
+msgid "``( )``"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:108
+msgid "Groups words: ``(printer OR scanner) AND error``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:109
+msgid "``\" \"``"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:110
+msgid "Searches the words in quotation marks as one phrase: ``\"printer error\"``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:114
+msgid "Search Index"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:116
+msgid "The fulltext search does not search the original article text, but a search index. When OTOBO adds the subject and the body of an article to the search index, it changes the text in the following way:"
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:119
+msgid "All words are converted to lower case."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:120
+msgid "Punctuation and special characters are removed."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:121
+msgid "Stop words are removed. Stop words are frequent words like *and*, *the* or *with* in English or *und*, *der* or *mit* in German."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:123
+msgid "Words shorter than three characters or longer than 30 characters are removed."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:124
+msgid "Each word is stored only once, at its first occurrence."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:125
+msgid "Only the first 1000 remaining words of the subject and of the body are stored."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:127
+msgid "Single words are found reliably. Phrase search, however, only works if the phrase is stored in the search index in exactly this form."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:132
+msgid "A phrase that contains stop words or short words is not found. For example, ``\"call and connect via TeamViewer\"`` is not found. The search index contains only *call connect via teamviewer*, because *and* is a stop word."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:136
+msgid "To search for such a phrase, remove the stop words and short words from it: ``\"call connect via TeamViewer\"``. This only finds the phrase if none of its words already occurs earlier in the subject or body. If this is not reliable enough, search for the words without quotation marks: ``call connect TeamViewer``."
+msgstr ""
+
+#: ../content/agent/tickets/search.rst:142
+msgid "Your administrator can change the stop words, the word lengths and the number of stored words in the system configuration. The administrator can also configure OTOBO to store the original article text in the search index."
 msgstr ""
 
 #: ../content/agent/tickets/service-view.rst:2
