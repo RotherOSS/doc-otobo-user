@@ -9,20 +9,7 @@
 # Martin Gruner <martin.gruner@otrs.com>, 2019
 # Balázs Úr, 2019
 msgid ""
-msgstr ""
-"Project-Id-Version: OTRS User Manual 7.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-04 07:55+0000\n"
-"PO-Revision-Date: 2026-07-16 14:13+0000\n"
-"Last-Translator: Balázs Úr <balazs@urbalazs.hu>\n"
-"Language-Team: Hungarian <http://translate.otobo.org/projects/otobo-11-1/manuals/otobo-user-manual/hu/>\n"
-"Language: hu\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16\n"
-"Generated-By: Babel 2.4.0\n"
+msgstr "Project-Id-Version: OTRS User Manual 7.0\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-12-04 07:55+0000\nPO-Revision-Date: 2026-12-11 23:00+0000\nLast-Translator: Balázs Úr <balazs@urbalazs.hu>\nLanguage-Team: Hungarian <http://translate.otobo.org/projects/otobo-11-1/manuals/otobo-user-manual/hu/>\nLanguage: hu\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=n != 1;\nX-Generator: Weblate 2026.9\nGenerated-By: Babel 2.4.0\n"
 
 #: ../content/agent.rst:8 ../content/agent/avatar.rst:9
 #: ../content/agent/calendar.rst:12 ../content/agent/customers.rst:7
@@ -43,7 +30,7 @@ msgstr ""
 
 #: ../content/agent/accessibility.rst:2 ../content/customer/accessibility.rst:2
 msgid "Accessibility"
-msgstr ""
+msgstr "Akadálymentesség"
 
 #: ../content/agent/accessibility.rst:4 ../content/customer/accessibility.rst:4
 msgid "OTOBO offers a high contrast skin for better accessibility. You can activate it in your :doc:`avatar/personal-preferences`."
@@ -72,14 +59,12 @@ msgid "Personal Menu"
 msgstr "Személyes menü"
 
 #: ../content/agent/avatar.rst:4
-#, fuzzy
 msgid "Use this menu to customize your profile in OTOBO. The personal menu is available via your avatar in the top left corner."
-msgstr "Használja ezt a menüpontot, hogy személyre szabja a profilját az OTRS-ben. A személyes menü a bal felső sarokban lévő avatáron keresztül érhető el."
+msgstr "Használja ezt a menüpontot, hogy személyre szabja a profilját az OTOBO-ban. A személyes menü a bal felső sarokban lévő profilképen keresztül érhető el."
 
 #: ../content/agent/avatar.rst:7
-#, fuzzy
 msgid "All settings changed in this menu affect only your profile, and does not affect the behavior of OTOBO for other agents."
-msgstr "Az ebben a menüben megváltoztatott összes beállítás csak az Ön profiljára van hatással, és nem befolyásolja az OTRS működését vagy más ügyintézőket."
+msgstr "Az ebben a menüben megváltoztatott összes beállítás csak az Ön profiljára van hatással, és nem befolyásolja az OTOBO működését más ügyintézőknél."
 
 #: ../content/agent/avatar/logout.rst:2 ../content/customer/avatar/logout.rst:2
 #: ../content/customer/avatar/logout.rst:9
@@ -87,9 +72,8 @@ msgid "Logout"
 msgstr "Kijelentkezés"
 
 #: ../content/agent/avatar/logout.rst:4
-#, fuzzy
 msgid "Use this menu item to leave OTOBO and go to the login screen."
-msgstr "Használja ezt a menüpontot, hogy kilépjen az OTRS-ből és eljusson a bejelentkező képernyőhöz."
+msgstr "Használja ezt a menüpontot, hogy kilépjen az OTOBO-ból, és eljusson a bejelentkező képernyőhöz."
 
 #: ../content/agent/avatar/logout.rst:8
 msgid "Clicking on this menu item will logout the agent without confirmation."
@@ -101,7 +85,7 @@ msgstr "Értesítések"
 
 #: ../content/agent/avatar/notifications.rst:4
 msgid "Use this screen to get an overview of notifications. The notification overview screen is available in the *Notifications* menu item of the *Avatar* menu."
-msgstr "Használja ezt a képernyőt, hogy áttekintést kapjon az értesítésekről. Az értesítés áttekintő képernyő az *Avatár* menü *Értesítések* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt, hogy áttekintést kapjon az értesítésekről. Az értesítés áttekintő képernyő a *Profilkép* alatt elérhető menü *Értesítések* menüpontjában érhető el."
 
 #: ../content/agent/avatar/notifications.rst:7
 msgid "If unread notifications are in this screen, a flag icon with number also indicates the number of unread notifications in the toolbar."
@@ -112,7 +96,6 @@ msgid "Notification Web View Screen"
 msgstr "Értesítési webnézet képernyő"
 
 #: ../content/agent/avatar/notifications.rst:14
-#, fuzzy
 msgid "Notifications can be filtered by clicking on a state name in the header of the overview widget. There is an option *All Notifications* to see all notifications. The numbers after the state names indicate how many notifications are in each state."
 msgstr "Az értesítések szűrhetők az áttekintő felületi elem fejlécén lévő állapotnévre kattintva. Létezik egy *Összes értesítés* lehetőség az összes értesítés megtekintéséhez. Az állapotnevek utáni számok azt jelzik, hogy hány értesítés van az egyes állapotokban."
 
@@ -165,14 +148,12 @@ msgid "Personal Preferences"
 msgstr "Személyes beállítások"
 
 #: ../content/agent/avatar/personal-preferences.rst:4
-#, fuzzy
 msgid "Use this screen to set personal preferences in OTOBO. The personal preferences screen is available in the *Personal Preferences* menu item of the *Avatar* menu."
-msgstr "Használja ezt a képernyőt, hogy beállítsa a személyes beállításokat az OTRS-ben. A személyes beállítások képernyő az *Avatár* menü *Személyes beállítások* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt, hogy beállítsa a személyes beállításokat az OTOBO-ban. A személyes beállítások képernyő a *Profilkép* alatt elérhető menü *Személyes beállítások* menüpontjában érhető el."
 
 #: ../content/agent/avatar/personal-preferences.rst:7
-#, fuzzy
 msgid "This overview screen consists of three modules."
-msgstr "Ez az áttekintő képernyő négy modulból áll."
+msgstr "Ez az áttekintő képernyő három modulból áll."
 
 #: ../content/agent/avatar/personal-preferences.rst:9
 #: ../content/agent/avatar/personal-preferences.rst:27
@@ -258,10 +239,8 @@ msgid "System configuration ``PreferencesGroups###GoogleAuthenticatorSecretKey``
 msgstr "A ``PreferencesGroups###GoogleAuthenticatorSecretKey`` rendszerbeállítás aktiválása szükséges a funkció használatához."
 
 #: ../content/agent/avatar/personal-preferences.rst:60
-#, fuzzy
-#| msgid "This is a two factor authentication token described in `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
 msgid "This is a two factor authentication token described in `RFC6238 <https://www.rfc-editor.org/info/rfc6238/>`__ to improve the account security. `Google Authenticator <https://en.wikipedia.org/wiki/Google_Authenticator>`__ is a mobile application to generate tokens, but any other generator application can be used."
-msgstr "Ez egy kétlépcsős hitelesítési token, amit az `RFC6238 <https://tools.ietf.org/html/rfc6238>`__ ír le a fiók biztonságának növelése érdekében. A `Google hitelesítő <https://en.wikipedia.org/wiki/Google_Authenticator>`__ egy mobil alkalmazás tokenek előállításához, de bármilyen egyéb előállító alkalmazás is használható."
+msgstr "Ez egy kétlépcsős hitelesítési token, amit az `RFC6238 <https://www.rfc-editor.org/info/rfc6238/>`__ ír le a fiók biztonságának növelése érdekében. A `Google Hitelesítő <https://hu.wikipedia.org/wiki/Google_Hiteles%C3%ADt%C5%91>`__ egy mobil alkalmazás tokenek előállításához, de bármilyen egyéb előállító alkalmazás is használható."
 
 #: ../content/agent/avatar/personal-preferences.rst:66
 msgid "Google Authenticator Widget"
@@ -285,16 +264,15 @@ msgstr "Profilkép"
 
 #: ../content/agent/avatar/personal-preferences.rst:82
 msgid "Here can be changed the image used as avatar image in *Ticket Zoom* screen and in the main menu."
-msgstr "Itt változtatható meg a *Jegynagyítás* képernyőn és a főmenüben avatárképként használt kép."
+msgstr "Itt változtatható meg a *Jegynagyítás* képernyőn és a főmenüben profilképként használt kép."
 
 #: ../content/agent/avatar/personal-preferences.rst:87
 msgid "Avatar Widget"
-msgstr "Avatár felületi elem"
+msgstr "Profilkép felületi elem"
 
 #: ../content/agent/avatar/personal-preferences.rst:89
-#, fuzzy
 msgid "It is not possible to upload an avatar image directly in OTOBO. You have to register your email address on `Gravatar <https://gravatar.com/>`__ to use this feature. Otherwise the first letters of first name and last name will be displayed."
-msgstr "Nem lehetséges egy avatárképet közvetlenül feltölteni az OTRS-be. A funkció használatához regisztrálnia kell az e-mail címét a `Gravatar <https://www.gravatar.com/>`__ oldalon. Egyébként a keresztnév és a vezetéknév első betűi lesznek megjelenítve."
+msgstr "Nem lehetséges egy profilképet közvetlenül feltölteni az OTOBO-ba. A funkció használatához regisztrálnia kell az e-mail-címét a `Gravatar <https://gravatar.com/>`__ oldalon. Egyébként a keresztnév és a vezetéknév első betűi lesznek megjelenítve."
 
 #: ../content/agent/avatar/personal-preferences.rst:95
 #: ../content/agent/faq/new.rst:53
@@ -302,18 +280,16 @@ msgid "Language"
 msgstr "Nyelv"
 
 #: ../content/agent/avatar/personal-preferences.rst:97
-#, fuzzy
 msgid "Use this widget to set the language for the OTOBO user interface."
-msgstr "Használja ezt a felületi elemet az OTRS felhasználói felület nyelvének beállításához."
+msgstr "Használja ezt a felületi elemet az OTOBO felhasználói felület nyelvének beállításához."
 
 #: ../content/agent/avatar/personal-preferences.rst:102
 msgid "Language Widget"
 msgstr "Nyelv felületi elem"
 
 #: ../content/agent/avatar/personal-preferences.rst:104
-#, fuzzy
 msgid "Only those languages are listed by default, in which OTOBO is translated more than 95%. To see all available languages, click on the refresh icon next to the drop-down list."
-msgstr "Csak azok a nyelvek vannak felsorolva alapértelmezetten, amelyeken az OTRS több mint 95%-ban le van fordítva. Az összes elérhető nyelv megtekintéséhez kattintson a legördülő lista melletti frissítés ikonra."
+msgstr "Csak azok a nyelvek vannak felsorolva alapértelmezetten, amelyeken az OTOBO több mint 95%-ban le van fordítva. Az összes elérhető nyelv megtekintéséhez kattintson a legördülő lista melletti frissítés ikonra."
 
 #: ../content/agent/avatar/personal-preferences.rst:109
 #, fuzzy
@@ -326,9 +302,8 @@ msgid "Time Zone"
 msgstr "Időzóna"
 
 #: ../content/agent/avatar/personal-preferences.rst:116
-#, fuzzy
 msgid "Each agent has to set the timezone of the current location to get proper date and time calculation in OTOBO."
-msgstr "Minden ügyintézőnek be kell állítania az aktuális földrajzi helyének időzónáját, hogy megfelelő dátum- és időszámítást kapjon az OTRS-ben."
+msgstr "Minden ügyintézőnek be kell állítania az aktuális földrajzi helyének időzónáját, hogy megfelelő dátum- és időszámítást kapjon az OTOBO-ban."
 
 #: ../content/agent/avatar/personal-preferences.rst:121
 msgid "Time Zone Widget"
@@ -458,9 +433,8 @@ msgid "Appointment Notifications Widget"
 msgstr "Időpont-értesítések felületi elem"
 
 #: ../content/agent/avatar/personal-preferences.rst:219
-#, fuzzy
 msgid "These settings are for change of visual appearance of OTOBO."
-msgstr "Ezek a beállítások az OTRS néhány vizuális megjelenésének megváltoztatásához vannak."
+msgstr "Ezek a beállítások az OTOBO vizuális megjelenésének megváltoztatásához vannak."
 
 #: ../content/agent/avatar/personal-preferences.rst:223
 #: ../content/customer/avatar/personal-preferences.rst:8
@@ -468,9 +442,8 @@ msgid "Skin"
 msgstr "Felszín"
 
 #: ../content/agent/avatar/personal-preferences.rst:225
-#, fuzzy
 msgid "In this widget can be selected the skin, that OTOBO should wear."
-msgstr "Ezen a felületi elemen választható ki az a felszín, amelyet az OTRS-nek viselnie kell."
+msgstr "Ezen a felületi elemen választható ki az a felszín, amelyet az OTOBO-nak viselnie kell."
 
 #: ../content/agent/avatar/personal-preferences.rst:230
 msgid "Skin Widget"
@@ -550,8 +523,6 @@ msgid "Click on the tick button in the right side of the setting widget."
 msgstr "Kattintson a pipa gombra a beállítási felületi elem jobb oldalán."
 
 #: ../content/agent/avatar/personal-preferences.rst:284
-#, fuzzy
-#| msgid "Advanced Preferences - Tree navigation Screen"
 msgid "Advanced Preferences - Tree Navigation Screen"
 msgstr "Speciális beállítások – fa navigációs képernyő"
 
@@ -580,9 +551,8 @@ msgid "When working with customers, resource planning and scheduling can be a co
 msgstr "Az ügyfelekkel történő munkavégzéskor az erőforrás-tervezés és ütemezés bonyolult feladat lehet. Az időpontok lehetővé teszik, hogy az ügyfelekkel ott és akkor találkozzon, ahol és amikor szükséges."
 
 #: ../content/agent/calendar.rst:7
-#, fuzzy
 msgid "OTOBO supports this requirement with calendars. Calendars allow management of appointments and resources inside the ticket system. You can connect your tickets to scheduled tasks and make them available to all users to see. This feature adds transparency to show your team's workload and prevent users from promising resources which are not available."
-msgstr "Az OTRS ezt a követelményt naptárakkal támogatja. A naptárak lehetővé teszik az időpontok és erőforrások kezelését a jegyrendszeren belül. Összekapcsolhatja a jegyeket az ütemezett feladatokkal, és elérhetővé teheti az összes felhasználó számára láthatóan. Ez a funkció átláthatóságot biztosít a csapatok munkaterhelésének megtekintéséhez és megakadályozza a felhasználókat az olyan erőforrások használatától, amelyek nem érhetők el."
+msgstr "Az OTOBO ezt a követelményt naptárakkal támogatja. A naptárak lehetővé teszik az időpontok és erőforrások kezelését a jegyrendszeren belül. Összekapcsolhatja a jegyeket az ütemezett feladatokkal, és elérhetővé teheti az összes felhasználó számára láthatóan. Ez a funkció átláthatóságot biztosít a csapatok munkaterhelésének megtekintéséhez, és megakadályozza a felhasználókat az olyan erőforrások használatától, amelyek nem érhetők el."
 
 #: ../content/agent/calendar/agenda-overview.rst:2
 msgid "Agenda Overview"
@@ -763,9 +733,8 @@ msgid "New Appointment"
 msgstr "Új időpont"
 
 #: ../content/agent/calendar/new-appointment.rst:4
-#, fuzzy
 msgid "Use this menu item to add new appointments to calendars. New appointments can be also added by clicking on the *Add Appointment* button either in :doc:`calendar-overview` or in :doc:`agenda-overview` screens. It is also possible to drag over a range of the calendar widget to setup a rough time span. Right after that, a dialog appears where the data can be inserted."
-msgstr "Használja ezt a menüpontot, hogy új időpontokat adjon a naptárakhoz. Új időpontok hozzáadhatók az *Időpont hozzáadása* gombra kattintva is a :doc:`calendar-overview` vagy a :doc:`agenda-overview` képernyőkön. Lehetőség van arra is, hogy a naptár felületi elem egy tartományán át húzva egy durva időtartamot állítson be. Közvetlenül azután egy kizárólagos párbeszédablak jelenik meg, ahol az adatok beszúrhatók."
+msgstr "Használja ezt a menüpontot, hogy új időpontokat adjon a naptárakhoz. Új időpontok hozzáadhatók az *Időpont hozzáadása* gombra kattintva is a :doc:`calendar-overview` vagy a :doc:`agenda-overview` képernyőkön. Lehetőség van arra is, hogy a naptár felületi elem egy tartományán át húzva egy durva időtartamot állítson be. Közvetlenül azután egy párbeszédablak jelenik meg, ahol az adatok beszúrhatók."
 
 #: ../content/agent/calendar/new-appointment.rst:16
 msgid "Appointment Settings"
@@ -831,7 +800,7 @@ msgstr "Erőforrás"
 #: ../content/agent/calendar/new-appointment.rst:42
 #: ../content/agent/calendar/resource-overview.rst:4
 msgid "Rother OSS TODO: This feature will be included in one of the next OTOBO releases. If you need it beforehand, please contact sales@otobo.de, we will find a solution."
-msgstr ""
+msgstr "Rother OSS teendő: ezt a funkciót az OTOBO következő kiadásainak egyike fogja tartalmazni. Ha korábban van rá szüksége, akkor vegye fel velünk a kapcsolatot a sales@otobo.de címen, és megoldást fogunk találni rá."
 
 #: ../content/agent/calendar/new-appointment.rst:46
 msgid "Start date"
@@ -897,7 +866,6 @@ msgid "Repeating Appointments"
 msgstr "Ismétlődő időpontok"
 
 #: ../content/agent/calendar/new-appointment.rst:78
-#, fuzzy
 msgid "If appointments need to be created in a recurring manner, it is possible to setup detailed information about the occurrences of an appointment."
 msgstr "Ha az időpontokat ismétlődő módon kell létrehozni, akkor lehetőség van részletes információkat beállítani egy időpont előfordulásaival kapcsolatban."
 
@@ -967,9 +935,8 @@ msgid "Customer Administration"
 msgstr "Ügyfél adminisztráció"
 
 #: ../content/agent/customers/customer-administration.rst:11
-#, fuzzy
 msgid "Use this screen to add customer companies to the system. A fresh OTOBO installation contains no customers by default. The customer management screen is available in the *Customer Administration* menu item of the *Customers* menu."
-msgstr "Használja ezt a képernyőt, hogy ügyfél-vállalatokat adjon a rendszerhez. Egy friss OTRS telepítés alapértelmezetten nem tartalmaz ügyfeleket. Az ügyfélkezelés képernyő az *Ügyfelek* menü *Ügyfél adminisztráció* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt, hogy ügyfél-vállalatokat adjon a rendszerhez. Egy friss OTOBO telepítés alapértelmezetten nem tartalmaz ügyfeleket. Az ügyfélkezelés képernyő az *Ügyfelek* menü *Ügyfél adminisztráció* menüpontjában érhető el."
 
 #: ../content/agent/customers/customer-administration.rst:18
 msgid "Customer Management Screen"
@@ -997,7 +964,7 @@ msgstr "Ügyfél hozzáadása képernyő"
 
 #: ../content/agent/customers/customer-administration.rst:41
 msgid "Customers can not be deleted from the system. They can only be deactivated by setting the *Validity* option to *invalid* or *invalid-temporarily*."
-msgstr "Az ügyfelek nem törölhetők a rendszerről. Azonban kikapcsolhatók az *Érvényesség* beállítás *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával."
+msgstr "Az ügyfelek nem törölhetők a rendszerből. Azonban kikapcsolhatók az *Érvényesség* beállítás *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával."
 
 #: ../content/agent/customers/customer-administration.rst:44
 #: ../content/agent/customers/customer-user-information-center.rst:55
@@ -1129,9 +1096,8 @@ msgstr "Érvényesség \\*"
 #: ../content/agent/customers/customer-user-administration.rst:156
 #: ../content/agent/faq/category-management.rst:73
 #: ../content/agent/faq/new.rst:44 ../content/agent/reports/reports.rst:73
-#, fuzzy
 msgid "Set the validity of this resource. Each resource can be used in OTOBO only, if this field is set to *valid*. Setting this field to *invalid* or *invalid-temporarily* will disable the use of the resource."
-msgstr "Állítsa be ennek az erőforrásnak az érvényességét. Minden erőforrás csak akkor használható az OTRS-ben, ha ez a mező *érvényes* értékre van állítva. Ennek a mezőnek az *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával letiltja az erőforrás használatát."
+msgstr "Állítsa be ennek az erőforrásnak az érvényességét. Minden erőforrás csak akkor használható az OTOBO-ban, ha ez a mező *érvényes* értékre van állítva. Ennek a mezőnek az *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával letiltja az erőforrás használatát."
 
 #: ../content/agent/customers/customer-information-center.rst:2
 msgid "Customer Information Center"
@@ -1139,7 +1105,7 @@ msgstr "Ügyfélinformációs-központ"
 
 #: ../content/agent/customers/customer-information-center.rst:4
 msgid "Customer information center is a dashboard, which displays all relevant tickets and customer users of a customer. This dashboard has the same purpose as the agent dashboard: to see all relevant information at a glance."
-msgstr ""
+msgstr "Az ügyfélinformációs-központ egy olyan vezérlőpult, amely megjeleníti egy ügyfél összes fontos jegyét és ügyfél-felhasználóját. Ennek a vezérlőpultnak ugyanaz a célja mint az ügyintézői vezérlőpultnak: az összes fontos információ megtekintése egyetlen pillantással."
 
 #: ../content/agent/customers/customer-information-center.rst:7
 msgid "Use this screen to access the customer dashboard. The dashboard is available in the *Customer Information Center* menu item of the *Customers* menu."
@@ -1150,9 +1116,8 @@ msgid "Manage Customer Tickets"
 msgstr "Ügyféljegyek kezelése"
 
 #: ../content/agent/customers/customer-information-center.rst:14
-#, fuzzy
 msgid "Clicking on the *Customer Information Center* menu item will open a search dialog to search for a customer or a customer user. At least two characters need to be entered here."
-msgstr "Az *Ügyfélinformációs-központ* menüpontra kattintva egy kizárólagos keresőablakot fog megnyitni egy ügyfél vagy ügyfél-felhasználó kereséséhez. Legalább két karaktert be kell írni ide."
+msgstr "Az *Ügyfélinformációs-központ* menüpontra kattintva egy keresőablakot fog megnyitni egy ügyfél vagy ügyfél-felhasználó kereséséhez. Legalább két karaktert be kell írni ide."
 
 #: ../content/agent/customers/customer-information-center.rst:20
 msgid "Customer or Customer User Search Dialog"
@@ -1187,7 +1152,6 @@ msgid "Customer Information Center Content Widgets"
 msgstr "Ügyfélinformációs-központ tartalmi felületi elemek"
 
 #: ../content/agent/customers/customer-information-center.rst:47
-#, fuzzy
 msgid "The *Customer Users* widget is used to list all customer users belong to the customer. It is possible to add or edit customer users, see the details and create tickets directly from the widget."
 msgstr "Az *Ügyfél-felhasználók* felületi elem használható az ügyfélhez tartozó összes ügyfél-felhasználó felsorolásához. Lehetőség van az ügyfél-felhasználók hozzáadására vagy szerkesztésére, a részletek megtekintésére, valamint jegyek létrehozására közvetlenül a felületi elemből."
 
@@ -1252,13 +1216,11 @@ msgid "Find the needed ticket in the new screen."
 msgstr "Keresse meg a szükséges jegyet az új képernyőn."
 
 #: ../content/agent/customers/customer-information-center.rst:82
-#, fuzzy
 msgid "The following widgets display tickets related to a customer."
-msgstr "A következő felületi elemek az ügyfélre vonatkozó jegyeket jelenítik meg."
+msgstr "A következő felületi elemek egy ügyfélre vonatkozó jegyeket jelenítik meg."
 
 #: ../content/agent/customers/customer-information-center.rst:84
 #: ../content/agent/customers/customer-user-information-center.rst:73
-#, fuzzy
 msgid "Each ticket widget has an own filter for displaying:"
 msgstr "Minden egyes jegy felületi elemnek saját szűrője van az alábbiak megjelenítéséhez:"
 
@@ -1293,7 +1255,6 @@ msgid "Reminder Tickets Widget"
 msgstr "Emlékeztető jegyek felületi elem"
 
 #: ../content/agent/customers/customer-information-center.rst:98
-#, fuzzy
 msgid "The *Escalated Tickets* widget lists the escalated tickets. Escalated tickets are after the time set in service level agreement, and therefore need to be worked on them immediately."
 msgstr "Az *Eszkalált jegyek* felületi elem az eszkalált jegyeket sorolja fel. Az eszkalált jegyek a szolgáltatási megállapodásban beállított idő után vannak, és ennélfogva azonnal dolgozni kell velük."
 
@@ -1332,7 +1293,6 @@ msgid "Customer Information Center Sidebar Widgets"
 msgstr "Ügyfélinformációs-központ oldalsáv felületi elemek"
 
 #: ../content/agent/customers/customer-information-center.rst:126
-#, fuzzy
 msgid "The following widgets are located on the right sidebar. There is a *Settings* widget to turn other widgets on or off, and some information widgets are also displayed here."
 msgstr "A következő felületi elemek a jobb oldalsávban találhatók. Van egy *Beállítások* felületi elem az egyéb felületi elemek be- vagy kikapcsolásához, valamint néhány információs felületi elem is itt jelenik meg."
 
@@ -1406,14 +1366,12 @@ msgid "A record of who your company deals with requires more information about t
 msgstr "Annak a személynek az aktája, akivel a vállalat foglalkozik, több információt igényel az adott személyről: fizikai hely szállítási és számlázási célok miatt, valamint az e-mail és a telefonos kapcsolati elérhetőségei."
 
 #: ../content/agent/customers/customer-user-administration.rst:14
-#, fuzzy
 msgid "OTOBO offers a great way to save individual information about contacts within organizations which your company serves. You can add as many personal connections into OTOBO as needed."
-msgstr "Az OTRS nagyszerű módot biztosít a partnerek személyes információnak elmentéséhez azon szervezeten belül, amelyet az Ön vállalata szolgál ki. Annyi személyes kapcsolati adatot adhat hozzá az OTRS-be, amennyi csak szükséges."
+msgstr "Az OTOBO nagyszerű módot biztosít a partnerek személyes információnak elmentéséhez azon szervezeten belül, amelyet az Ön vállalata szolgál ki. Annyi személyes kapcsolati adatot adhat hozzá az OTOBO-ba, amennyi csak szükséges."
 
 #: ../content/agent/customers/customer-user-administration.rst:17
-#, fuzzy
 msgid "Use this screen to add a customer user to the system. A fresh OTOBO installation contains no customer users by default. The customer user management screen is available in the *Customer User Administration* menu item of the *Customers* menu."
-msgstr "Használja ezt a képernyőt, hogy egy ügyfél-felhasználót adjon a rendszerhez. Egy friss OTRS telepítés alapértelmezetten nem tartalmaz ügyfél-felhasználókat. Az ügyfél-felhasználó kezelésének képernyője az *Ügyfelek* menü *Ügyfél-felhasználó adminisztráció* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt, hogy egy ügyfél-felhasználót adjon a rendszerhez. Egy friss OTOBO telepítés alapértelmezetten nem tartalmaz ügyfél-felhasználókat. Az ügyfél-felhasználó kezelésének képernyője az *Ügyfelek* menü *Ügyfél-felhasználó adminisztráció* menüpontjában érhető el."
 
 #: ../content/agent/customers/customer-user-administration.rst:24
 msgid "Customer User Management Screen"
@@ -1445,7 +1403,7 @@ msgstr "Ügyfél-felhasználó hozzáadása képernyő"
 
 #: ../content/agent/customers/customer-user-administration.rst:53
 msgid "Customer users can not be deleted from the system. They can only be deactivated by setting the *Validity* option to *invalid* or *invalid-temporarily*."
-msgstr "Az ügyfél-felhasználók nem törölhetők a rendszerről. Azonban kikapcsolhatók az *Érvényesség* beállítás *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával."
+msgstr "Az ügyfél-felhasználók nem törölhetők a rendszerből. Azonban kikapcsolhatók az *Érvényesség* beállítás *érvénytelen* vagy *átmenetileg érvénytelen* értékre állításával."
 
 #: ../content/agent/customers/customer-user-administration.rst:58
 msgid "Click on a customer user in the list of customer users."
@@ -1533,7 +1491,7 @@ msgstr "E-mail \\*"
 
 #: ../content/agent/customers/customer-user-administration.rst:123
 msgid "The email address of the customer user."
-msgstr "Az ügyfél-felhasználó e-mail címe."
+msgstr "Az ügyfél-felhasználó e-mail-címe."
 
 #: ../content/agent/customers/customer-user-administration.rst:126
 msgid "The customer company the customer user belongs to. Select a customer from the list. Customers can be added in :doc:`customer-administration`."
@@ -1573,7 +1531,7 @@ msgstr "Ügyfél-felhasználó információs-központ"
 
 #: ../content/agent/customers/customer-user-information-center.rst:4
 msgid "Customer user information center is a dashboard, which displays all relevant tickets and customers of a customer user. This dashboard has the same purpose as the agent dashboard: to see all relevant information at a glance."
-msgstr ""
+msgstr "Az ügyfél-felhasználó információs-központ egy olyan vezérlőpult, amely megjeleníti egy ügyfél-felhasználó összes fontos jegyét és ügyfelét. Ennek a vezérlőpultnak ugyanaz a célja mint az ügyintézői vezérlőpultnak: az összes fontos információ megtekintése egyetlen pillantással."
 
 #: ../content/agent/customers/customer-user-information-center.rst:7
 msgid "Use this screen to access the customer user dashboard. The dashboard is available in the *Customer User Information Center* menu item of the *Customers* menu."
@@ -1584,9 +1542,8 @@ msgid "Manage Customer User Tickets"
 msgstr "Ügyfél-felhasználó jegyek kezelése"
 
 #: ../content/agent/customers/customer-user-information-center.rst:14
-#, fuzzy
 msgid "Clicking on the *Customer User Information Center* menu item will open a search dialog to search a customer user. At least two characters need to be entered here."
-msgstr "Az *Ügyfél-felhasználó információs-központ* menüpontra kattintva egy kizárólagos keresőablakot fog megnyitni egy ügyfél-felhasználó kereséséhez. Legalább két karaktert be kell írni ide."
+msgstr "Az *Ügyfél-felhasználó információs-központ* menüpontra kattintva egy keresőablakot fog megnyitni egy ügyfél-felhasználó kereséséhez. Legalább két karaktert be kell írni ide."
 
 #: ../content/agent/customers/customer-user-information-center.rst:20
 msgid "Customer User Search Dialog"
@@ -1638,9 +1595,8 @@ msgid "To search for tickets of a customer:"
 msgstr "Egy ügyfél jegyeinek kereséséhez:"
 
 #: ../content/agent/customers/customer-user-information-center.rst:71
-#, fuzzy
 msgid "The following widgets display tickets related to a customer user."
-msgstr "A következő felületi elemek az ügyfél-felhasználóra vonatkozó jegyeket jelenítik meg."
+msgstr "A következő felületi elemek egy ügyfél-felhasználóra vonatkozó jegyeket jelenítik meg."
 
 #: ../content/agent/customers/customer-user-information-center.rst:75
 msgid "Assigned to customer user: tickets which are assigned to the customer user."
@@ -1691,12 +1647,10 @@ msgid "Agent Dashboard"
 msgstr "Ügyintézői vezérlőpult"
 
 #: ../content/agent/dashboard/index.rst:13
-#, fuzzy
 msgid "One of the most important features about the dashboard is that is completely customizable. That means that you can configure each part as you want, showing or hiding elements. It is even possible to relocate these elements within the same column by clicking on and dragging the header of an element, and dropping them elsewhere. Each element is named *widget*. The system has some widgets ready to use out of the box, but the modular design of the dashboard screen is prepared to integrate custom widgets easily."
 msgstr "A vezérlőpult egyik legfontosabb szolgáltatása, hogy teljesen személyre szabható. Ez azt jelenti, hogy minden részét úgy állíthatja be, ahogy csak szeretné, megjeleníthet vagy elrejthet elemeket. Lehetséges még ezen elemek áthelyezése is ugyanazon oszlopon belül az elem fejlécére kattintva és elhúzva, majd máshova ejtve azokat. Az egyes elemeket *felületi elemnek* hívják. A rendszer számos azonnal használható, kulcsrakész felületi elemmel rendelkezik, de a vezérlőpult képernyő moduláris felépítése elő van készítve egyéni felületi elemek könnyű integrálásához."
 
 #: ../content/agent/dashboard/index.rst:19
-#, fuzzy
 msgid "The content of this screen is arranged in two main columns, on the left column you normally can see information about tickets classified by their states like: reminder, escalated, new, and open. On each of these widgets you can filter the results to see all of the tickets that you are allowed to access, tickets you have locked, the ones that are located in agent defined queues, among other filters. There are also other kind of widgets in this column and they are all described below."
 msgstr "Ezen képernyő tartalma két főoszlopra rendezett. A bal oldali oszlopban normális esetben információkat láthat a jegyekről az állapotuk szerint osztályozva, mint például emlékeztető, eszkalált, új és nyitott. Ezen felületi elemek mindegyikén szűrheti a találatokat, hogy megtekinthesse az összes olyan jegyet, amelyhez hozzáférhet, azokat a jegyeket, amelyeket zárolt, azokat, amelyek az ügyintéző által meghatározott várólistákban találhatók egyéb szűrők között. Másfajta felületi elemek is vannak ebben az oszlopban, és ezek mind le vannak írva lentebb."
 
@@ -1718,7 +1672,7 @@ msgstr "A fejléc három részből áll."
 
 #: ../content/agent/dashboard/index.rst:37
 msgid "Avatar image"
-msgstr "Avatárkép"
+msgstr "Profilkép"
 
 #: ../content/agent/dashboard/index.rst:37
 msgid "The :doc:`../avatar` and the :doc:`../avatar/logout` possibilities."
@@ -1729,7 +1683,6 @@ msgid "Toolbar icons"
 msgstr "Eszköztár ikonok"
 
 #: ../content/agent/dashboard/index.rst:40
-#, fuzzy
 msgid "Icons with numbers indicating some ticket actions with the number of related tickets. The icons and search boxes are not activated by default."
 msgstr "Számokkal rendelkező ikonok, amelyek néhány jegyműveletet jeleznek a vonatkozó jegyek számával. Az ikonok és a keresődobozok alapértelmezetten nincsenek bekapcsolva."
 
@@ -1884,7 +1837,6 @@ msgid "Running Process Tickets Widget"
 msgstr "Futó folyamatjegyek felületi elem"
 
 #: ../content/agent/dashboard/index.rst:172
-#, fuzzy
 msgid "The *Ticket Queue Overview* widget gives an overview as a ticket count matrix, where the rows represent queues and the columns represent the ticket states. Each cell displays the number of tickets in a defined state that belongs to a particular queue."
 msgstr "A *Jegyvárólista áttekintő* felületi elem egy áttekintőt ad jegyszám mátrixként, ahol a sorok a várólistákat ábrázolják, és az oszlopok a jegyállapotokat képviselik. Minden egyes cella azon meghatározott állapotú jegyek számát jeleníti meg, amelyek az egyes várólistákhoz tartoznak."
 
@@ -1945,7 +1897,7 @@ msgstr "Naptár befejezési idő"
 
 #: ../content/agent/dashboard/index.rst:194
 msgid "Navigate to *Frontend* → *Agent* → *View* and select a view to add the dynamic field to."
-msgstr "Navigáljon a *Frontend* → *Agent* → *View* ághoz és válasszon egy nézetet, amelyhez a dinamikus mezőt hozzá kell adni."
+msgstr "Navigáljon a *Frontend* → *Agent* → *View* ághoz, és válasszon egy nézetet, amelyhez a dinamikus mezőt hozzá kell adni."
 
 #: ../content/agent/dashboard/index.rst:196
 msgid "For example add these dynamic fields to *New Phone Ticket* screen and *New Email Ticket* screen to set the dates at ticket creation time, or to *Ticket Free Fields* screen to set the dates for existing ticket in the *Miscellaneous* → *Free Fields* menu item of the :doc:`../tickets/ticket-zoom` screen."
@@ -2050,18 +2002,16 @@ msgid "Logged-In Users Widget"
 msgstr "Bejelentkezett felhasználók felületi elem"
 
 #: ../content/agent/dashboard/index.rst:291
-#, fuzzy
 msgid "The *OTOBO News* widget displays news from an RSS feed."
-msgstr "Az *OTRS hírek* felületi elem híreket jelenít meg egy RSS hírforrásból."
+msgstr "Az *OTOBO hírek* felületi elem híreket jelenít meg egy RSS hírforrásból."
 
 #: ../content/agent/dashboard/index.rst:295
 msgid "To change the RSS feed source, see ``DashboardBackend###0410-RSS`` setting."
 msgstr "Az RSS hírforrás megváltoztatásához nézze meg a ``DashboardBackend###0410-RSS`` beállítást."
 
 #: ../content/agent/dashboard/index.rst:300
-#, fuzzy
 msgid "OTOBO News Widget"
-msgstr "Új felületi elemek hozzáadásához:"
+msgstr "OTOBO hírek felületi elem"
 
 #: ../content/agent/dashboard/index.rst:302
 msgid "The *Appointments* widget displays the appointments for today, tomorrow and for this week."
@@ -2570,18 +2520,16 @@ msgid "FAQ articles contain answers for frequently asked questions, or they cont
 msgstr "A GyIK bejegyzések a gyakran ismételt kérdésekre adnak választ, valamint közös tudásbázist tartalmaznak."
 
 #: ../content/agent/faq.rst:6
-#, fuzzy
 msgid "Creating FAQ articles should be done based on customer tickets. A good knowledge base contains all relevant information, that occurs during ticket handling. FAQ articles can be easily attached to new tickets in any ticket or article creation screens. This can help agents to shorten the time when answering a ticket."
-msgstr "A GyIK bejegyzések létrehozását az ügyféljegyek alapján kell elvégezni. Egy jó tudásbázis tartalmazza az összes fontos információt, ami a jegykezelés során fordult elő. A GyIK bejegyzések egyszerűen csatolhatók az új jegyekhez bármely jegy- vagy bejegyzéslétrehozási képernyőn. Ez segíthet az ügyintézőknek egy jegy megválaszolásához szükséges idő lerövidítésében."
+msgstr "A GyIK bejegyzések létrehozását az ügyféljegyek alapján kell elvégezni. Egy jó tudásbázis tartalmazza az összes fontos információt, ami a jegykezelés során fordult elő. A GyIK bejegyzések egyszerűen csatolhatók az új jegyekhez bármely jegy- vagy bejegyzés-létrehozási képernyőn. Ez segíthet az ügyintézőknek egy jegy megválaszolásához szükséges idő lerövidítésében."
 
 #: ../content/agent/faq/category-management.rst:2
 msgid "Category Management"
 msgstr "Kategóriakezelés"
 
 #: ../content/agent/faq/category-management.rst:8
-#, fuzzy
 msgid "Use this screen to manage categories available in FAQ articles. A fresh OTOBO installation already contains a category by default. The category management screen is available in the *Category Management* menu item of the *FAQ* menu."
-msgstr "Használja ezt a képernyőt a GyIK bejegyzésekben elérhető kategóriák kezeléséhez. Egy friss OTRS telepítés alapértelmezetten már tartalmaz egy kategóriát. A kategóriakezelő képernyő a *GyIK* menü *Kategóriakezelés* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt a GyIK bejegyzésekben elérhető kategóriák kezeléséhez. Egy friss OTOBO telepítés alapértelmezetten már tartalmaz egy kategóriát. A kategóriakezelő képernyő a *GyIK* menü *Kategóriakezelés* menüpontjában érhető el."
 
 #: ../content/agent/faq/category-management.rst:15
 msgid "FAQ Category Management Screen"
@@ -2835,9 +2783,8 @@ msgid "Link"
 msgstr "Összekapcsolás"
 
 #: ../content/agent/faq/faq-zoom.rst:44
-#, fuzzy
 msgid "This menu item opens the standard link screen of OTOBO. FAQ articles can be linked to other FAQ articles or tickets. Existing links can also be managed here."
-msgstr "Ez a menüpont az OTRS szabványos összekapcsolás képernyőjét nyitja meg. A GyIK bejegyzések összekapcsolhatók egyéb GyIK bejegyzésekkel vagy jegyekkel. A meglévő kapcsolatokat is itt lehet kezelni."
+msgstr "Ez a menüpont az OTOBO szabványos összekapcsolás képernyőjét nyitja meg. A GyIK bejegyzések összekapcsolhatók egyéb GyIK bejegyzésekkel vagy jegyekkel. A meglévő kapcsolatokat is itt lehet kezelni."
 
 #: ../content/agent/faq/faq-zoom.rst:0 ../content/agent/faq/faq-zoom.rst:51
 msgid "Link FAQ Screen"
@@ -2929,9 +2876,8 @@ msgid "Language Management"
 msgstr "Nyelvkezelés"
 
 #: ../content/agent/faq/language-management.rst:8
-#, fuzzy
 msgid "Use this screen to manage languages available in FAQ articles. A fresh OTOBO installation already contains some languages by default. The language management screen is available in the *Language Management* menu item of the *FAQ* menu."
-msgstr "Használja ezt a képernyőt a GyIK bejegyzésekben elérhető nyelvek kezeléséhez. Egy friss OTRS telepítés alapértelmezetten már tartalmaz néhány nyelvet. A nyelvkezelés képernyő a *GyIK* menü *Nyelvkezelés* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt a GyIK bejegyzésekben elérhető nyelvek kezeléséhez. Egy friss OTOBO telepítés alapértelmezetten már tartalmaz néhány nyelvet. A nyelvkezelés képernyő a *GyIK* menü *Nyelvkezelés* menüpontjában érhető el."
 
 #: ../content/agent/faq/language-management.rst:15
 msgid "FAQ Language Management Screen"
@@ -3246,9 +3192,8 @@ msgid "Reports"
 msgstr "Jelentések"
 
 #: ../content/agent/reports/reports.rst:5
-#, fuzzy
 msgid "Use this screen to manage reports. A fresh OTOBO installation contains no reports by default. The reports management screen is available in the *Reports* menu item of the *Reports* menu."
-msgstr "Használja ezt a képernyőt a jelentések kezeléséhez. Egy friss OTRS telepítés alapértelmezetten nem tartalmaz jelentéseket. A jelentéskezelés képernyő a *Jelentések* menü *Jelentések* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt a jelentések kezeléséhez. Egy friss OTOBO telepítés alapértelmezetten nem tartalmaz jelentéseket. A jelentéskezelés képernyő a *Jelentések* menü *Jelentések* menüpontjában érhető el."
 
 #: ../content/agent/reports/reports.rst:12
 msgid "Reports Overview Screen"
@@ -3341,7 +3286,7 @@ msgstr "További információkért nézze meg a `Cron szócikket a Wikipédián 
 
 #: ../content/agent/reports/reports.rst:90
 msgid "Times are in the system timezone."
-msgstr "Az idők a rendszer időzónában vannak."
+msgstr "Az idők a rendszer időzónájában vannak."
 
 #: ../content/agent/reports/reports.rst:93
 msgid "Automatic generation language"
@@ -3441,9 +3386,8 @@ msgid "After all information is collected and set, click on the *Save* or *Save 
 msgstr "Az összes információ összegyűjtése és beállítása után kattintson a *Mentés* vagy a *Mentés és befejezés* gombra a jelentés mentéséhez."
 
 #: ../content/agent/reports/statistics.rst:4
-#, fuzzy
 msgid "Use this screen to manage statistics. A fresh OTOBO installation already contains some statistics by default. The statistics management screen is available in the *Statistics* menu item of the *Reports* menu."
-msgstr "Használja ezt a képernyőt a statisztikák kezeléséhez. Egy friss OTRS telepítés alapértelmezetten már tartalmaz néhány statisztikát. A statisztikakezelés képernyő a *Jelentések* menü *Statisztikák* menüpontjában érhető el."
+msgstr "Használja ezt a képernyőt a statisztikák kezeléséhez. Egy friss OTOBO telepítés alapértelmezetten már tartalmaz néhány statisztikát. A statisztikakezelés képernyő a *Jelentések* menü *Statisztikák* menüpontjában érhető el."
 
 #: ../content/agent/reports/statistics.rst:11
 msgid "Statistics Overview Screen"
@@ -3454,9 +3398,8 @@ msgid "Manage Statistics"
 msgstr "Statisztikák kezelése"
 
 #: ../content/agent/reports/statistics.rst:17
-#, fuzzy
 msgid "Three type of statistics are available in OTOBO."
-msgstr "Háromféle statisztika érhető el az OTRS-ben."
+msgstr "Háromféle statisztika érhető el az OTOBO-ban."
 
 #: ../content/agent/reports/statistics.rst:22
 msgid "Add Statistics Screen"
@@ -3487,9 +3430,8 @@ msgid "Non-configurable complex statistics."
 msgstr "Nem beállítható összetett statisztikák."
 
 #: ../content/agent/reports/statistics.rst:33
-#, fuzzy
 msgid "To create new statistics:"
-msgstr "Egy új statisztika létrehozásához:"
+msgstr "Új statisztikák létrehozásához:"
 
 #: ../content/agent/reports/statistics.rst:35
 msgid "Click on the *Add Statistics* button in the left sidebar."
@@ -3504,9 +3446,8 @@ msgid "Add General Specification Section"
 msgstr "Általános specifikáció hozzáadása szakasz"
 
 #: ../content/agent/reports/statistics.rst:45
-#, fuzzy
 msgid "To edit statistics:"
-msgstr "Egy statisztika szerkesztéséhez:"
+msgstr "Statisztikák szerkesztéséhez:"
 
 #: ../content/agent/reports/statistics.rst:47
 msgid "Click on a statistics number in the list of statistics."
@@ -3522,9 +3463,8 @@ msgid "Edit General Specification Section"
 msgstr "Általános specifikáció szerkesztése szakasz"
 
 #: ../content/agent/reports/statistics.rst:56
-#, fuzzy
 msgid "To import statistics:"
-msgstr "Egy statisztika importálásához:"
+msgstr "Statisztikák importálásához:"
 
 #: ../content/agent/reports/statistics.rst:58
 msgid "Click on the *Import Statistics* button in the left sidebar."
@@ -3543,12 +3483,10 @@ msgid "Import Statistics Configuration Screen"
 msgstr "Statisztikák beállításának importálása képernyő"
 
 #: ../content/agent/reports/statistics.rst:69
-#, fuzzy
 msgid "To export statistics:"
-msgstr "Egy statisztika exportálásához:"
+msgstr "Statisztikák exportálásához:"
 
 #: ../content/agent/reports/statistics.rst:71
-#, fuzzy
 msgid "Click on the download icon in the list of statistics."
 msgstr "Kattintson a letöltés ikonra a statisztikák listájában."
 
@@ -3557,21 +3495,18 @@ msgid "Choose a location in your computer to save the ``.xml`` file."
 msgstr "Válasszon egy helyet a számítógépén az ``.xml`` fájl mentéséhez."
 
 #: ../content/agent/reports/statistics.rst:74
-#, fuzzy
 msgid "To delete statistics:"
-msgstr "Egy statisztika törléséhez:"
+msgstr "Statisztikák törléséhez:"
 
 #: ../content/agent/reports/statistics.rst:76
 msgid "Click on the trash icon in the list of statistics."
 msgstr "Kattintson a kuka ikonra a statisztikák listájában."
 
 #: ../content/agent/reports/statistics.rst:79
-#, fuzzy
 msgid "To run statistics:"
-msgstr "Egy statisztika futtatásához:"
+msgstr "Statisztikák futtatásához:"
 
 #: ../content/agent/reports/statistics.rst:81
-#, fuzzy
 msgid "Click on the play icon in the list of statistics."
 msgstr "Kattintson a lejátszás ikonra a statisztikák listájában."
 
@@ -3588,9 +3523,8 @@ msgid "View Statistics Screen"
 msgstr "Statisztikák megtekintése képernyő"
 
 #: ../content/agent/reports/statistics.rst:90
-#, fuzzy
 msgid "To preview statistics:"
-msgstr "Egy statisztika előnézetéhez:"
+msgstr "Statisztikák előnézetéhez:"
 
 #: ../content/agent/reports/statistics.rst:92
 #, fuzzy
@@ -3636,7 +3570,7 @@ msgstr "Eredmény formátumok \\*"
 
 #: ../content/agent/reports/statistics.rst:126
 msgid "You can select, in which format should be able to see the statistics."
-msgstr "Kiválaszthatja, hogy mely formátumban kell megtekinteni a statisztikát."
+msgstr "Kiválaszthatja, hogy milyen formátumban kellene látnia a statisztikákat."
 
 #: ../content/agent/reports/statistics.rst:129
 msgid "Time Zone \\*"
@@ -3683,9 +3617,8 @@ msgid "Enabling the dashboard widget will activate caching for this statistics i
 msgstr "A vezérlőpult felületi elem engedélyezése aktiválni fogja a statisztika gyorsítótárának használatát a vezérlőpulton."
 
 #: ../content/agent/reports/statistics.rst:148
-#, fuzzy
 msgid "Set the validity of this resource. Each resource can be used in OTOBO only, if this field is set to *valid*. Setting this field to *invalid* will disable the use of the resource."
-msgstr "Állítsa be ennek az erőforrásnak az érvényességét. Minden erőforrás csak akkor használható az OTRS-ben, ha ez a mező *érvényes* értékre van állítva. Ennek a mezőnek az *érvénytelen* értékre állításával letiltja az erőforrás használatát."
+msgstr "Állítsa be ennek az erőforrásnak az érvényességét. Minden erőforrás csak akkor használható az OTOBO-ban, ha ez a mező *érvényes* értékre van állítva. Ennek a mezőnek az *érvénytelen* értékre állításával letiltja az erőforrás használatát."
 
 #: ../content/agent/reports/statistics.rst:154
 msgid "Ticket Attributes for Statistics"
@@ -4055,7 +3988,7 @@ msgstr "StateType"
 
 #: ../content/agent/reports/statistics.rst:301
 msgid "State type of the ticket."
-msgstr "A jegy állapottípusa."
+msgstr "A jegy állapotának típusa."
 
 #: ../content/agent/reports/statistics.rst:304
 msgid "UntilTime"
@@ -4120,7 +4053,7 @@ msgstr "Folyamat"
 
 #: ../content/agent/reports/statistics.rst:325
 msgid "The name of the process in which a process ticket is involved."
-msgstr "A folyamat neve, amelyben egy folyamatjegy részt vesz."
+msgstr "A folyamat neve, amelyben egy folyamatjegy szerepel."
 
 #: ../content/agent/reports/statistics.rst:328
 msgid "Activity"
@@ -4144,7 +4077,7 @@ msgstr "DynamicField_NévX"
 
 #: ../content/agent/reports/statistics.rst:334
 msgid "The name of the dynamic fields added to the system. The list of dynamic fields is different in each system."
-msgstr "A rendszerhez hozzáadott dinamikus mezők neve. A dinamikus mezők listája minden egyes rendszeren eltérő."
+msgstr "A rendszerhez hozzáadott dinamikus mezők neve. A dinamikus mezők listája eltérő az egyes rendszerekben."
 
 #: ../content/agent/search.rst:2 ../content/agent/search/search.rst:2
 #: ../content/agent/tickets/search.rst:2
@@ -4201,9 +4134,8 @@ msgid "A ticket is similar to a medical report created for a hospital patient. W
 msgstr "Egy jegy hasonló a kórházi betegnek létrehozott orvosi jelentéshez. Ha egy beteg először látogatja meg a kórházat, akkor egy orvosi jelentést hoznak létre az összes szükséges személyes és orvosi információ tárolására a betegről. Több látogatás alkalmával, amint ugyanaz vagy további orvosok látják el, az ellátó orvos frissíti a jelentést a beteg egészségi állapotáról és a folyamatos kezelésről szóló új információk hozzáadásával. Ez teszi lehetővé bármely más orvosnak vagy az ápolószemélyzetnek, hogy teljes képet kapjanak a szóban forgó ügyben. Ha a beteg meggyógyul és elhagyja a kórházat, akkor az orvosi jelentés minden információját archiválják, és a jelentést lezárják."
 
 #: ../content/agent/tickets.rst:12
-#, fuzzy
 msgid "Ticket systems such as OTOBO handle tickets like normal emails. The messages are saved in the system. When a customer sends a request, a new ticket is generated by the system which is comparable to a new medical report being created. The response to this new ticket is comparable to a doctor’s entry in the medical report. A ticket is closed if an answer is sent back to the customer, or if the ticket is separately closed by the system. If a customer responds again on an already closed ticket, the ticket is reopened with the new information added."
-msgstr "A jegyrendszerek – mint például az OTRS – úgy kezelik a jegyeket mint a normál leveleket. Az üzenetek a rendszerben vannak elmentve. Ha egy ügyfél kérést küld, akkor a rendszer egy új jegyet állít elő, amely egy létrehozott orvosi jelentéssel hasonlítható össze. Az új jegyre adott válasz hasonló egy orvos bejegyzésével az orvosi jelentésen. Egy jegy lezárásra kerül, ha egy választ visszaküldtek az ügyfélnek, vagy ha a jegyet külön lezárta a rendszer. Ha egy ügyfél ismét kérést intéz egy már lezárt jegyre, akkor a jegyet újranyitják az új információk hozzáadásával."
+msgstr "A jegyrendszerek – mint például az OTOBO – úgy kezelik a jegyeket mint a normál leveleket. Az üzenetek a rendszerben vannak elmentve. Ha egy ügyfél kérést küld, akkor a rendszer egy új jegyet állít elő, amely egy létrehozott orvosi jelentéssel hasonlítható össze. Az új jegyre adott válasz hasonló egy orvos bejegyzésével az orvosi jelentésen. Egy jegy lezárásra kerül, ha egy választ visszaküldtek az ügyfélnek, vagy ha a jegyet külön lezárta a rendszer. Ha egy ügyfél ismét kérést intéz egy már lezárt jegyre, akkor a jegyet újranyitják az új információk hozzáadásával."
 
 #: ../content/agent/tickets.rst:22 ../content/agent/tickets/ticket-zoom.rst:10
 msgid "Ticket Zoom Screen"
@@ -4337,17 +4269,15 @@ msgstr "Használja a szűrődobozt egy bizonyos oszlop megkereséséhez az *Elé
 #: ../content/agent/tickets/queue-view.rst:61
 #: ../content/agent/tickets/service-view.rst:57
 #: ../content/agent/tickets/status-view.rst:45
-#, fuzzy
 msgid "It is possible to sort tickets by a specific attribute, but not all attributes can be used for sort."
-msgstr "Lehetőség van a jegyek szűrésére egy bizonyos attribútum szerint, de nem minden attribútum használható szűrőként. A szűrhető attribútumok egy szűrő ikonnal vannak jelölve az oszlopfejlécben."
+msgstr "Lehetséges a jegyeket egy adott attribútum szerint rendezni, de nem minden attribútum használható a rendezéshez."
 
 #: ../content/agent/tickets/escalation-view.rst:56
 #: ../content/agent/tickets/queue-view.rst:63
 #: ../content/agent/tickets/service-view.rst:59
 #: ../content/agent/tickets/status-view.rst:47
-#, fuzzy
 msgid "To sort tickets:"
-msgstr "Jegyek szűréséhez:"
+msgstr "Jegyek rendezéséhez:"
 
 #: ../content/agent/tickets/escalation-view.rst:58
 #: ../content/agent/tickets/queue-view.rst:65
@@ -4406,10 +4336,8 @@ msgid "This view has an own menu to manage tickets. Select a checkbox in the row
 msgstr "Ez a nézet saját menüvel rendelkezik a jegyek kezeléséhez. Jelöljön be egy jelölőnégyzetet egy jegy sorában, hogy látható legyen ez a menü."
 
 #: ../content/agent/tickets/escalation-view.rst:-1
-#, fuzzy
-#| msgid "Small Escalation View"
 msgid "Small Escalation View Menu"
-msgstr "Kis eszkalációs nézet"
+msgstr "Kis eszkalációs nézet menü"
 
 #: ../content/agent/tickets/escalation-view.rst:82
 #: ../content/agent/tickets/queue-view.rst:89
@@ -4438,7 +4366,7 @@ msgstr "Feloldás"
 #: ../content/agent/tickets/service-view.rst:88
 #: ../content/agent/tickets/status-view.rst:76
 msgid "Unlock a ticket to give it back to the queue."
-msgstr ""
+msgstr "Egy jegy feloldása a várólistába való visszarakáshoz."
 
 #: ../content/agent/tickets/escalation-view.rst:88
 #: ../content/agent/tickets/queue-view.rst:95
@@ -4488,9 +4416,8 @@ msgstr "Lezárás"
 #: ../content/agent/tickets/queue-view.rst:104
 #: ../content/agent/tickets/service-view.rst:100
 #: ../content/agent/tickets/status-view.rst:88
-#, fuzzy
 msgid "Close this ticket."
-msgstr "A jegy zárolási állapota."
+msgstr "A jegy lezárása."
 
 #: ../content/agent/tickets/escalation-view.rst:100
 #: ../content/agent/tickets/queue-view.rst:107
@@ -4505,7 +4432,7 @@ msgstr "Gyors lezárás"
 #: ../content/agent/tickets/service-view.rst:103
 #: ../content/agent/tickets/status-view.rst:91
 msgid "Close this ticket by one click."
-msgstr ""
+msgstr "A jegy lezárása egyetlen kattintással."
 
 #: ../content/agent/tickets/escalation-view.rst:104
 #: ../content/agent/tickets/queue-view.rst:111
@@ -4637,14 +4564,13 @@ msgstr "Válasszon egy várólistát, ahova az új jegyet el kell helyezni. A v�
 
 #: ../content/agent/tickets/new-email-ticket.rst:35
 #: ../content/agent/tickets/new-phone-ticket.rst:27
-#, fuzzy
 msgid "The service category of this ticket."
-msgstr "A jegy állapota."
+msgstr "A jegy szolgáltatáskategóriája."
 
 #: ../content/agent/tickets/new-email-ticket.rst:39
 #: ../content/agent/tickets/new-phone-ticket.rst:31
 msgid "This field is available if ``Ticket::Service`` is enabled."
-msgstr ""
+msgstr "Ez a mező akkor érhető el, ha a ``Ticket::Service`` beállítás engedélyezve van."
 
 #: ../content/agent/tickets/new-email-ticket.rst:42
 #: ../content/agent/tickets/new-phone-ticket.rst:34
@@ -4654,7 +4580,7 @@ msgstr "Szolgáltatási megállapodás"
 #: ../content/agent/tickets/new-email-ticket.rst:42
 #: ../content/agent/tickets/new-phone-ticket.rst:34
 msgid "Select one of the Service Level Agreements if available."
-msgstr ""
+msgstr "Válassza ki a szolgáltatási megállapodások egyikét, ha elérhető."
 
 #: ../content/agent/tickets/new-email-ticket.rst:49
 #: ../content/agent/tickets/new-phone-ticket.rst:41
@@ -4674,9 +4600,8 @@ msgstr "Engedélyezze a ``Ticket::Responsible`` beállítást egy másik ügyint
 
 #: ../content/agent/tickets/new-email-ticket.rst:52
 #: ../content/agent/tickets/new-phone-ticket.rst:44
-#, fuzzy
 msgid "Select an agent responsible for the ticket."
-msgstr "A jegy felelős ügyintézője."
+msgstr "Válasszon egy ügyintézőt, aki felelős a jegyért."
 
 #: ../content/agent/tickets/new-email-ticket.rst:55
 #: ../content/agent/tickets/new-phone-ticket.rst:47
@@ -4954,9 +4879,8 @@ msgid "Application For Leave Process Activity Dialog"
 msgstr "Eltávozási kérelem folyamat tevékenység-párbeszédablak"
 
 #: ../content/agent/tickets/new-process-ticket.rst:35
-#, fuzzy
 msgid "The fields displayed depend on the process, therefore no explanation is described here for those fields."
-msgstr "Az itt megjelenített mezők a folyamattól függenek, ennélfogva nincs itt magyarázat ismertetve azokhoz a mezőkhöz."
+msgstr "A megjelenített mezők a folyamattól függenek, ennélfogva nincs itt magyarázat ismertetve azokhoz a mezőkhöz."
 
 #: ../content/agent/tickets/queue-view.rst:2
 msgid "Queue View"
@@ -5020,10 +4944,8 @@ msgid "Small Queue View Screen"
 msgstr "Kis várólista nézet képernyő"
 
 #: ../content/agent/tickets/queue-view.rst:-1
-#, fuzzy
-#| msgid "Small Queue View"
 msgid "Small Queue View Menu"
-msgstr "Kis várólista nézet"
+msgstr "Kis várólista nézet menü"
 
 #: ../content/agent/tickets/queue-view.rst:114
 msgid "Medium Queue View"
@@ -5080,16 +5002,12 @@ msgstr "A párbeszédablak ezen része használható egy keresési sablon elment
 
 #: ../content/agent/tickets/search.rst:33
 #: ../content/agent/tickets/search.rst:43
-#, fuzzy
-#| msgid "Click on the *Run Search* button."
 msgid "Click on the *Run search* button."
 msgstr "Kattintson a *Keresés futtatása* gombra."
 
 #: ../content/agent/tickets/search.rst:49
-#, fuzzy
-#| msgid "The template will be deleted immediately without confirmation!"
 msgid "The template is deleted immediately without confirmation."
-msgstr "A sablon azonnal törölve lesz megerősítés nélkül!"
+msgstr "A sablon azonnal törölve lesz megerősítés nélkül."
 
 #: ../content/agent/tickets/search.rst:54
 #, fuzzy
@@ -5098,16 +5016,12 @@ msgid "To open the *Search Results* screen of a template directly, use the *Prof
 msgstr "Használja a *Profil hivatkozás* gombot a *Keresési eredmények* képernyőre történő közvetlen eljutáshoz. Ez a keresési sablon állandó hivatkozása."
 
 #: ../content/agent/tickets/search.rst:59
-#, fuzzy
-#| msgid "Filters in use"
 msgid "Filters in Use"
 msgstr "Használatban lévő szűrők"
 
 #: ../content/agent/tickets/search.rst:61
-#, fuzzy
-#| msgid "This part lists the filters, that are used for the search."
 msgid "This part lists the filters that are used for the search."
-msgstr "Ez a rész azok a szűrőket sorolja fel, amelyeket a keresésénél használnak."
+msgstr "Ez a rész azokat a szűrőket sorolja fel, amelyeket a keresésénél használnak."
 
 #: ../content/agent/tickets/search.rst:63
 msgid "To remove a filter, click on the *⊟* button next to the field."
@@ -5276,10 +5190,8 @@ msgid "Small Service View Screen"
 msgstr "Kis szolgáltatás nézet képernyő"
 
 #: ../content/agent/tickets/service-view.rst:-1
-#, fuzzy
-#| msgid "Small Service View"
 msgid "Small Service View Menu"
-msgstr "Kis szolgáltatás nézet"
+msgstr "Kis szolgáltatás nézet menü"
 
 #: ../content/agent/tickets/service-view.rst:106
 #, fuzzy
@@ -5348,10 +5260,8 @@ msgid "Small Status View Screen"
 msgstr "Kis állapot nézet képernyő"
 
 #: ../content/agent/tickets/status-view.rst:-1
-#, fuzzy
-#| msgid "Small Status View"
 msgid "Small Status View Menu"
-msgstr "Kis állapot nézet"
+msgstr "Kis állapot nézet menü"
 
 #: ../content/agent/tickets/status-view.rst:99
 msgid "Medium Status View"
@@ -5379,10 +5289,8 @@ msgid "Large Status View Screen"
 msgstr "Nagy állapot nézet képernyő"
 
 #: ../content/agent/tickets/status-view.rst:145
-#, fuzzy
-#| msgid "Floating Menu of Large Queue View"
 msgid "Floating Menu of Status Queue View"
-msgstr "Nagy várólista nézet lebegő menüje"
+msgstr "Az állapot várólistanézetének lebegő menüje"
 
 #: ../content/agent/tickets/status-view.rst:145
 msgid "Floating Menu of Large Status View"
@@ -5581,7 +5489,7 @@ msgstr "Kimenő e-mail"
 
 #: ../content/agent/tickets/ticket-zoom.rst:193
 msgid "This menu item opens a new window to send an email and add the email as article to the ticket. This screen is very similar to an email client screen."
-msgstr "Ez a menüpont új ablakot nyit meg egy e-mail küldéséhez és az e-mail hozzáadásához a jegy bejegyzéseként. Ez a képernyő nagyon hasonló egy e-mail kliens képernyőjéhez."
+msgstr "Ez a menüpont új ablakot nyit meg egy e-mail küldéséhez és az e-mail hozzáadásához a jegy bejegyzéseként. Ez a képernyő nagyon hasonló egy e-mail-kliens képernyőjéhez."
 
 #: ../content/agent/tickets/ticket-zoom.rst:0
 #: ../content/agent/tickets/ticket-zoom.rst:199
@@ -5619,9 +5527,8 @@ msgstr "Ez lesz az e-mail *Címzett* mezője."
 #: ../content/agent/tickets/ticket-zoom.rst:215
 #: ../content/agent/tickets/ticket-zoom.rst:506
 #: ../content/agent/tickets/ticket-zoom.rst:560
-#, fuzzy
 msgid "You can select a customer user from OTOBO or any valid email address can be added here."
-msgstr "Kiválaszthat egy ügyfél-felhasználót az OTRS-ből, vagy bármilyen érvényes e-mail cím megadható itt."
+msgstr "Kiválaszthat egy ügyfél-felhasználót az OTOBO-ból, vagy bármilyen érvényes e-mail-cím megadható itt."
 
 #: ../content/agent/tickets/ticket-zoom.rst:241
 #: ../content/agent/tickets/ticket-zoom.rst:532
@@ -5662,7 +5569,7 @@ msgstr "Válassza ki a jegy lezárási állapotát."
 
 #: ../content/agent/tickets/ticket-zoom.rst:311
 msgid "Close the ticket by one click."
-msgstr ""
+msgstr "A jegy lezárása egyetlen kattintással."
 
 #: ../content/agent/tickets/ticket-zoom.rst:314
 msgid "This menu item opens the :doc:`new-process-ticket` screen to start a process from this ticket."
@@ -5695,9 +5602,8 @@ msgid "Ticket Free Text Screen"
 msgstr "Jegy szabad szöveg képernyő"
 
 #: ../content/agent/tickets/ticket-zoom.rst:351
-#, fuzzy
 msgid "This menu item opens the standard link screen of OTOBO. Tickets can be linked to other tickets, FAQ articles or appointments. Existing links can also be managed here."
-msgstr "Ez a menüpont az OTRS szabványos összekapcsolás képernyőjét nyitja meg. A jegyek összekapcsolhatók egyéb jegyekkel, GyIK bejegyzésekkel vagy időpontokkal. A meglévő kapcsolatokat is itt lehet kezelni."
+msgstr "Ez a menüpont az OTOBO szabványos összekapcsolás képernyőjét nyitja meg. A jegyek összekapcsolhatók egyéb jegyekkel, GyIK bejegyzésekkel vagy időpontokkal. A meglévő kapcsolatokat is itt lehet kezelni."
 
 #: ../content/agent/tickets/ticket-zoom.rst:0
 #: ../content/agent/tickets/ticket-zoom.rst:358
@@ -6037,19 +5943,19 @@ msgstr ""
 
 #: ../content/history.rst:3
 msgid "Documentation History"
-msgstr ""
+msgstr "Dokumentáció előzményei"
 
 #: ../content/history.rst:5
 msgid "2019 - OTRS User Manual - OTRS AG (https://otrs.com)"
-msgstr ""
+msgstr "2019 – OTRS felhasználói kézikönyv – OTRS AG (https://otrs.com)"
 
 #: ../content/history.rst:6
 msgid "2020 - OTOBO User Tutorial - Rother OSS GmbH (https://otobo.de)"
-msgstr ""
+msgstr "2020 – OTOBO felhasználói oktatóanyag – Rother OSS GmbH (https://otobo.de)"
 
 #: ../content/history.rst:8
 msgid "Published by: Rother OSS GmbH, (https://otobo.de), Oberwalting 31, 94339 Leiblfing, Germany. Authors: OTRS AG (original version), Rother OSS GmbH (https://otobo.de)"
-msgstr ""
+msgstr "Közzétette: Rother OSS GmbH, (https://otobo.de), Oberwalting 31, 94339 Leiblfing, Germany. Szerzők: OTRS AG (eredeti verzió), Rother OSS GmbH (https://otobo.de)"
 
 #: ../content/history.rst:11
 msgid "Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license can be found on the `GNU website <https://www.gnu.org/licenses/fdl-1.3.txt>`__."
@@ -6057,7 +5963,7 @@ msgstr "Engedélyt adunk Önnek a jelen dokumentum sokszorosítására, terjeszt
 
 #: ../content/index.rst:7
 msgid "OTOBO User Tutorial"
-msgstr ""
+msgstr "OTOBO felhasználói oktatóanyag"
 
 #: ../content/index.rst:9
 msgid "This work is copyrighted by OTRS AG (https://otrs.com), Zimmersmühlenweg 11, 61440 Oberursel, Germany."
@@ -6068,30 +5974,28 @@ msgid "Copyright © for modifications and amendments ROTHER OSS GmbH (https://ot
 msgstr ""
 
 #: ../content/index.rst:15
-#, fuzzy
 msgid "Terms and Conditions OTRS: Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license can be found on the GNU website."
-msgstr "Engedélyt adunk Önnek a jelen dokumentum sokszorosítására, terjesztésére és/vagy módosítására a Free Software Foundation által kiadott GNU Free Documentation License 1.3-as, vagy bármely azt követő verziójának feltételei alapján. Nincs Nem Változtatható szakasz, nincs Címlapszöveg, nincs Hátlapszöveg. A jelen licenc egy példányát a `GNU weboldalán <https://www.gnu.org/licenses/fdl-1.3.txt>`__ találja."
+msgstr "OTRS felhasználási feltételek: Engedélyt adunk Önnek a jelen dokumentum sokszorosítására, terjesztésére és/vagy módosítására a Free Software Foundation által kiadott GNU Free Documentation License 1.3-as, vagy bármely azt követő verziójának feltételei alapján. Nincs Nem Változtatható szakasz, nincs Címlapszöveg, nincs Hátlapszöveg. A jelen licenc egy példányát a GNU weboldalán találja."
 
 #: ../content/index.rst:22
 msgid "Terms and Conditions Rother OSS: Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled \"COPYING\"."
-msgstr ""
+msgstr "Rother OSS felhasználási feltételek: Engedélyt adunk Önnek a jelen dokumentum sokszorosítására, terjesztésére és/vagy módosítására a Free Software Foundation által kiadott GNU Free Documentation License 1.3-as, vagy bármely azt követő verziójának feltételei alapján. Nincs Nem Változtatható szakasz, nincs Címlapszöveg, nincs Hátlapszöveg. A jelen licenc egy példányát a „COPYING” szakaszban találja."
 
 #: ../content/index.rst:29
 msgid "Published by: Rother OSS GmbH, (https://otobo.io), Oberwalting 31, 94339 Leiblfing, Germany."
-msgstr ""
+msgstr "Közzétette: Rother OSS GmbH, (https://otobo.io), Oberwalting 31, 94339 Leiblfing, Németország."
 
 #: ../content/index.rst:32
 msgid "Authors: OTRS AG (original version), Rother OSS GmbH (https://otobo.io)."
-msgstr ""
+msgstr "Szerzők: OTRS AG (eredeti verzió), Rother OSS GmbH (https://otobo.io)."
 
 #: ../content/introduction.rst:2
 msgid "Introduction"
 msgstr "Bevezetés"
 
 #: ../content/introduction.rst:4
-#, fuzzy
 msgid "This manual is intended for use by OTOBO agents. The chapters describe the usage of the OTOBO software as an agent user."
-msgstr "Ezt a kézikönyvet OTRS ügyintézők általi felhasználásra szánták. A fejezetek az OTRS szoftver használatát mutatják be ügyintéző felhasználóként."
+msgstr "Ezt a kézikönyvet OTOBO ügyintézők általi felhasználásra szánták. A fejezetek az OTOBO szoftver használatát mutatják be ügyintéző felhasználóként."
 
 #: ../content/introduction.rst:9
 msgid "Login to Agent Interface"
@@ -6102,14 +6006,12 @@ msgid "The agent interface is available at the following location."
 msgstr "Az ügyintézői felület a következő helyen érhető el."
 
 #: ../content/introduction.rst:15 ../content/introduction.rst:51
-#, fuzzy
 msgid "You have to replace ``<OTOBO_HOST>`` with your domain."
-msgstr "Ki kell cserélnie az ``<OTRS_HOST>`` tartományt a saját tartományával."
+msgstr "Ki kell cserélnie az ``<OTOBO_HOST>`` tartományt a saját tartományával."
 
 #: ../content/introduction.rst:21
-#, fuzzy
 msgid "You need an agent account to be able to use OTOBO. If you have no account yet, please contact your administrator."
-msgstr "Szüksége van egy ügyintézői fiókra, hogy használni tudja az OTRS-t. Ha még nincs fiókja, akkor vegye fel a kapcsolatot a rendszergazdával."
+msgstr "Szüksége van egy ügyintézői fiókra, hogy használni tudja az OTOBO-t. Ha még nincs fiókja, akkor vegye fel a kapcsolatot a rendszergazdával."
 
 #: ../content/introduction.rst:27
 msgid "Agent Login Screen"
