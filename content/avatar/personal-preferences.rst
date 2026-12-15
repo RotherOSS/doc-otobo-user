@@ -96,7 +96,7 @@ Only those languages are listed by default, in which OTOBO is translated more th
 
 .. seealso::
 
-   Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/developer/10.0/en/content/contributing/translate.html>`__ for more information about translating OTOBO.
+   Translation status of incomplete languages are low, but you can help to improve the translation. See the `developer manual <https://doc.otobo.org/manual/dev/10.1/en/content/contributing/translate.html>`__ for more information about translating OTOBO.
 
 
 Time Zone
