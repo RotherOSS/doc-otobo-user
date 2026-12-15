@@ -97,7 +97,7 @@ Quick Close
    Close this ticket by one click.
 
 Move
-   The ticket can be moved to an other queue..
+   The ticket can be moved to an other queue.
 
 
 Medium Service View
